@@ -1,0 +1,1 @@
+Rails6 と Bootstrap4の導入の際に困ったことまとめ
