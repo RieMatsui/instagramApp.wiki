@@ -1,3 +1,3 @@
 まず今回導入するDeviseの公式ドキュメントにアクセスしてください。
 
-公式ドキュメント）devise
+[devise 公式](https://github.com/plataformatec/devise)
